@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Create beatbox rhythms with a free browser sequencer, live pads, original presets, practice guides, and local beat saving.">
+  <title>Beatbox Studio — Free Browser Beat Sequencer</title>
+  <link rel="canonical" href="https://example.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7751341503177836" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Beatbox Studio","applicationCategory":"MusicApplication","operatingSystem":"Any","description":"A browser-based beatbox rhythm sequencer and educational beatboxing guide","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <a class="brand" href="#studio" aria-label="Beatbox Studio home"><span class="brand-mark">B</span><span>Beatbox <strong>Studio</strong></span></a>
+  <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Primary navigation">
+    <a href="#studio">Studio</a><a href="#presets">Presets</a><a href="#learn">Learn</a><a href="#guide">Guides</a><a href="#faq">FAQ</a><a href="#about">About</a>
+  </nav>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme">◐</button>
+</header>
+
+<main id="main">
+<section id="studio" class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Browser beatbox lab</p>
+    <h1>Build a rhythm. Feel the flow.</h1>
+    <p>Program synthesized percussion, perform from your keyboard, save patterns, and learn the foundations of beatboxing.</p>
+  </div>
+  <aside class="ad-slot ad-header" aria-label="Advertisement"><span>Advertisement</span></aside>
+</section>
+
+<section class="studio-shell" aria-label="Beat sequencer">
+  <div class="toolbar">
+    <button id="playBtn" class="primary-btn">▶ Play</button>
+    <button id="stopBtn" class="icon-btn" aria-label="Stop">■</button>
+    <button id="clearBtn" class="tool-btn">Clear</button>
+    <label>BPM <input id="bpm" type="range" min="60" max="180" value="110"><output id="bpmOut">110</output></label>
+    <label>Swing <input id="swing" type="range" min="0" max="60" value="8"><output id="swingOut">8%</output></label>
+    <button id="saveBtn" class="tool-btn">Save</button>
+  </div>
+
+  <div class="visualizer-wrap"><canvas id="visualizer" width="960" height="150" aria-label="Live master audio visualizer"></canvas><span id="status" role="status">Ready — press Play to start audio</span></div>
+  <div id="sequencer" class="sequencer" role="grid" aria-label="16-step beat sequencer"></div>
+
+  <div class="pad-section">
+    <div class="section-head"><h2>Live pads</h2><span>Computer keyboard</span></div>
+    <div id="pads" class="pads"></div>
+  </div>
+</section>
+
+<section id="presets" class="content-section">
+  <div class="section-head"><div><p class="eyebrow">Start with a groove</p><h2>Preset patterns</h2></div></div>
+  <div class="preset-grid" id="presetGrid"></div>
+  <div class="saved-row">
+    <h3>Saved beats</h3>
+    <div id="savedBeats" class="saved-beats"></div>
+  </div>
+</section>
+
+<section id="learn" class="content-section learning">
+  <p class="eyebrow">Learn rhythm</p><h2>From first beat to confident performance</h2>
+  <div class="article-grid">
+    <article id="guide"><span class="article-no">01</span><h3>Boots and cats: the beginner method</h3><p><strong>“Boots”</strong> is a beginner-friendly kick idea, made with a short closed-mouth puff and a firm lip seal. <strong>“Cats”</strong> suggests a crisp hi-hat or closed consonant. Speak slowly: <em>boots—cats—boots—cats</em>. Keep each syllable equal in duration before speeding up.</p><p>Build a loose four-beat loop. On counts 1 and 3, say a soft kick. On counts 2 and 4, say a snare-like “k” or “pff.” Add a quiet “ts” between the main beats. If a sound becomes painful or breathless, stop and reset. Comfort and control matter more than loudness.</p><p>Practice 60–90 seconds at a time. Set the sequencer to 70–90 BPM, listen to the grid, then leave out or add a step until the pattern feels relaxed. A metronome is useful, but avoid forcing a rigid performance: small timing variations can create human groove.</p></article>
+    <article><span class="article-no">02</span><h3>BPM, bars, and 16 steps</h3><p>BPM means beats per minute. At 120 BPM, one quarter-beat lasts 0.5 seconds. This studio uses a 16-step grid, with four steps for each quarter beat in many 4/4 patterns. You can therefore place four steps per beat or combine steps to create eighth-note and sixteenth-note subdivisions.</p><p>Start slowly and count “one-e-and-a, two-e-and-a” while placing hits. A downbeat is a strong starting pulse; backbeats often arrive on steps 5 and 13 in a four-beat loop. Leave intentional gaps: silence helps the ear recognize accents and prevents every rhythm from sounding cluttered.</p></article>
+    <article><span class="article-no">03</span><h3>Breath, posture, and vocal care</h3><p>Stand or sit tall with relaxed shoulders. Take a quiet breath through the nose or mouth, using the lower ribs rather than lifting the chest. Keep the throat soft and produce each effect without squeezing the neck. A small, repeated movement usually sounds better than a loud push.</p><p>Warm up briefly, then drink water. Stop if you feel pain, persistent hoarseness, dizziness, or unusual throat tightness. Beatboxing should not hurt. A teacher or qualified healthcare professional can provide individualized advice when symptoms persist.</p></article>
+  </div>
+</section>
+
+<section class="content-section guide-copy">
+  <div><p class="eyebrow">A practical routine</p><h2>Understanding rhythm and control</h2></div>
+  <div class="prose-columns">
+    <article><h3>Build a 7-day practice habit</h3><ol><li>Day 1: practice steady breaths and eight equal kicks.</li><li>Day 2: alternate kick and hi-hat sounds.</li><li>Day 3: add a snare on beats 2 and 4.</li><li>Day 4: use the visualizer and play a preset slowly.</li><li>Day 5: copy a rhythm, alter one step, and hear the result.</li><li>Day 6: record a short phrase and remove harsh mistakes.</li><li>Day 7: perform a loop twice at a comfortable BPM.</li></ol></article>
+    <article><h3>Microphone and recording basics</h3><p>If you connect an external microphone, begin with moderate gain. Listen for clipping: red meters, crackling, or a “distorted” edge are signs that the input is too strong. Keep the microphone slightly off-axis and at a comfortable distance, then adjust placement instead of simply increasing volume.</p><p>Exported beats contain patterns and synthesized audio only. You remain responsible for confirming that any original vocal, recording, or third-party material you add can be used for your intended purpose.</p></article>
+  </div>
+  <div class="glossary" id="glossary"><h3>Rhythm glossary</h3><dl><div><dt>Accent</dt><dd>A hit that is emphasized relative to nearby hits.</dd></div><div><dt>Quantize</dt><dd>Moving played timing onto a regular grid.</dd></div><div><dt>Swing</dt><dd>Delayed alternate subdivisions that add a lilting feel.</dd></div><div><dt>Tempo</dt><dd>The number of beats per minute.</dd></div><div><dt>Ghost note</dt><dd>A quiet or subtle rhythmic hit.</dd></div><div><dt>Loop</dt><dd>A repeating short section of music.</dd></div></dl></div>
+</section>
+
+<section id="faq" class="content-section"><p class="eyebrow">Questions answered</p><h2>Frequently asked questions</h2><div class="faq" id="faqList"></div></section>
+
+<section id="about" class="content-section about-grid">
+  <article><p class="eyebrow">About</p><h2>Independent creative software</h2><p>Beatbox Studio is a browser-based educational music tool created for experimenting with rhythm, sequencing, synthesized percussion, and vocal practice. It uses Web Audio and local browser storage. It does not send a beat pattern to a server unless a hosting provider receives ordinary page requests.</p><p>It is not a medical or professional vocal-training service. Synthesized sounds are practice tools and do not replace an experienced vocal coach or a healthcare professional.</p></article>
+  <article><h3>Privacy-conscious by design</h3><p>Saved beats and preferences remain in this browser through localStorage. Do not store private or sensitive information in beat names. Microphone features, if you add or enable them, require explicit browser permission. Advertising may use Google cookies when enabled and approved.</p></article>
+</section>
+</main>
+
+<div class="ad-slot ad-footer" aria-label="Advertisement"><span>Advertisement</span></div>
+
+<footer>
+  <div><strong>Beatbox Studio</strong><p>A free browser rhythm lab.</p></div>
+  <nav aria-label="Footer navigation"><button class="text-btn" data-modal="privacy">Privacy Policy</button><button class="text-btn" data-modal="terms">Terms</button><button class="text-btn" data-modal="cookies">Cookie Notice</button><button class="text-btn" data-modal="accessibility">Accessibility</button><button class="text-btn" data-modal="contact">Contact</button></nav>
+  <p>© <span id="year"></span> Beatbox Studio · Independent educational project</p>
+</footer>
+
+<dialog id="modal"><div class="modal-head"><h2 id="modalTitle"></h2><button id="closeModal" aria-label="Close">×</button></div><div id="modalBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><div class="noscript">Beatbox Studio requires JavaScript for the sequencer. Enable JavaScript and reload this page.</div></noscript>
+<script src="app.js"></script>
+</body>
+</html>
